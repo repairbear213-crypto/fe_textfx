@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.fetextfx.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["ClientLanguageMixin", "GhostMixin", "MegaFontMixin", "MinecraftFontMixin", "InscriptionTableMixin", "SpellTooltipMixin", "SpellWheelMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

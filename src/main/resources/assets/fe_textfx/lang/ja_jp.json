@@ -1,0 +1,6 @@
+{
+ "fe_textfx.spellbook_glitched": "虚妄終末のスペルブック",
+ "fe_textfx.star_particle_common_lore": "砕け散った星の粒子は、未だ瞬き続けている",
+ "fe_textfx.warning.modernui": "[FE TextFx] Modern UIがインストールされていない場合、一部の装飾が機能しない可能性があります。Modern UIをインストールすることを§l強く§r推奨します",
+ "fe_textfx.spellbook_concentration": "%s"
+}
